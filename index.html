@@ -1,286 +1,563 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" data-theme="dark">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ali Kassem | Software Developer</title>
-  <meta name="description" content="Ali Kassem - Full Stack Developer building responsive web experiences with modern technologies.">
-  <meta name="theme-color" content="#0b1020">
-  <meta property="og:title" content="Ali Kassem | Software Developer">
-  <meta property="og:description" content="Full Stack Developer building responsive web experiences with modern technologies.">
-  <meta property="og:type" content="website">
-  <script>
-    // Apply saved theme before first paint to avoid a flash
-    document.documentElement.classList.add('js');
-    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="https://kit.fontawesome.com/5ac5147b95.js" crossorigin="anonymous" defer></script>
-</head>
-<body>
-<a class="skip-link" href="#main">Skip to content</a>
-<div class="scroll-progress" aria-hidden="true"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ali Kassem | Junior Full-Stack Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Ali Kassem, a Junior Full-Stack Software Engineer specializing in C#, ASP.NET Core, Java, Spring Boot, React, and Angular."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Ali Kassem" />
+    <link rel="canonical" href="https://alikassem877.github.io/my-portfolio/" />
+    <meta name="theme-color" content="#0b1020" />
 
-<header class="navbar">
-  <a href="#home" class="logo">Ali Kassem</a>
-  <nav id="site-nav" class="nav-menu" aria-label="Main">
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-  <div class="nav-tools">
-    <button class="theme-toggle" type="button" aria-label="Switch to light theme">
-      <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i>
-    </button>
-    <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</header>
+    <!-- Open Graph -->
+    <meta property="og:title" content="Ali Kassem | Junior Full-Stack Software Engineer" />
+    <meta
+      property="og:description"
+      content="Full-stack projects and software engineering experience by Ali Kassem."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://alikassem877.github.io/my-portfolio/" />
+    <meta property="og:image" content="https://alikassem877.github.io/my-portfolio/ali-kassem.jpg" />
+    <meta property="og:image:alt" content="Portrait of Ali Kassem" />
 
-<main id="main">
-  
-<section id="home" class="hero wrap">
-  <div class="hero-copy">
-    <p class="hero-role">Junior Software Engineer | Full-Stack Developer</p>
-    <h1>Hi, I'm Ali Kassem <span class="wave" aria-hidden="true">👋</span></h1>
-    <p class="hero-subtitle">I build full-stack web applications and backend systems using Next.js, TypeScript, C#, and ASP.NET Core.</p>
-    <div class="hero-actions">
-      <a id="resume-button" class="button button-primary" href="Ali Kassem CV.pdf?v=3" target="_blank" rel="noopener">View Resume</a>
-      <a class="button button-ghost" href="#contact">Get in touch</a>
-    </div>
-  </div>
-  <div class="hero-image">
-    <img src="profile.jpeg" alt="Portrait of Ali Kassem" width="320" height="320" fetchpriority="high">
-  </div>
-</section>
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ali Kassem | Junior Full-Stack Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Full-stack projects and software engineering experience by Ali Kassem."
+    />
+    <meta name="twitter:image" content="https://alikassem877.github.io/my-portfolio/ali-kassem.jpg" />
 
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ali Kassem",
+        "url": "https://alikassem877.github.io/my-portfolio/",
+        "jobTitle": "Junior Full-Stack Software Engineer",
+        "image": "https://alikassem877.github.io/my-portfolio/ali-kassem.jpg",
+        "sameAs": [
+          "https://github.com/alikassem877",
+          "https://www.linkedin.com/in/alikassem877"
+        ]
+      }
+    </script>
 
-<section id="about" class="section wrap">
-  <h2>About me</h2>
-  <div class="section-body">
-    <p>I'm a Junior Software Engineer and Full-Stack Developer focused on building practical web applications and backend systems.</p>
-    <p>I work with Next.js, TypeScript, C#, ASP.NET Core, and PostgreSQL. My experience includes developing Dealer SaaS independently and contributing to Baytak Care during my TechTalks Software Engineering Internship.</p>
+    <script>
+      // Apply saved or system theme before first paint to prevent FOUC
+      document.documentElement.classList.add("js");
+      try {
+        var savedTheme = localStorage.getItem("theme");
+        var prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
+        var theme = savedTheme || (prefersLight ? "light" : "dark");
+        document.documentElement.dataset.theme = theme;
+        var metaTheme = document.querySelector('meta[name="theme-color"]');
+        if (metaTheme) metaTheme.setAttribute("content", theme === "light" ? "#f6f7fb" : "#0b1020");
+      } catch (e) {}
+    </script>
 
-    <dl class="facts">
-      <div><dt>Focus</dt><dd>Full-Stack</dd></div>
-      <div><dt>Projects</dt><dd>3</dd></div>
-      <div><dt>Team experience</dt><dd>Internship</dd></div>
-    </dl>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233347d1'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial' font-size='34' font-weight='700' fill='white'%3EA%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
 
-    <h3>Education</h3>
-    <div class="education">
-      <p class="education-degree">Technical License in Information Technology - Software</p>
-      <p class="education-meta">Al-Afaq Institutes for Information &amp; Technology, 2023 - 2026</p>
-    </div>
-  </div>
-</section>
+    <header class="navbar" id="navbar">
+      <div class="navbar-inner wrap">
+        <a href="#home" class="logo">Ali Kassem</a>
 
+        <nav id="site-nav" class="nav-menu" aria-label="Main">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
 
-<section id="skills" class="section wrap">
-  <h2>Skills</h2>
-  <div class="section-body">
-    <p>Technologies I use to build full-stack applications, backend systems, and maintainable software.</p>
+        <div class="nav-tools">
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch to light theme"
+            title="Toggle color theme"
+          >
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </button>
 
-    <div class="skill-groups">
-      <div class="skill-group">
-        <h3>Frontend</h3>
-        <ul>
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-          <li>TypeScript</li>
-          <li>React</li>
-          <li>Next.js</li>
-          <li>Tailwind CSS</li>
-        </ul>
+          <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="site-nav"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
       </div>
+    </header>
 
-      <div class="skill-group">
-        <h3>Backend</h3>
-        <ul>
-          <li>C#</li>
-          <li>ASP.NET Core</li>
-          <li>Next.js APIs</li>
-          <li>Prisma ORM</li>
-        </ul>
+    <main id="main">
+      <section id="home" class="hero wrap">
+        <div class="hero-copy">
+          <div class="availability-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Junior Full-Stack &amp; Backend Roles
+          </div>
+
+          <p class="hero-role">
+            Junior Software Engineer | Full-Stack Developer
+          </p>
+          <h1>
+            Hi, I'm Ali Kassem <span class="wave" aria-hidden="true">👋</span>
+          </h1>
+          <p class="hero-subtitle">
+            I build full-stack web applications and backend systems using C#,
+            ASP.NET Core, Java, Spring Boot, React, and Angular.
+          </p>
+          <div class="hero-actions">
+            <a
+              id="resume-button"
+              class="button button-primary"
+              href="ali-kassem-cv.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Resume
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-ghost" href="#projects">Explore Projects</a>
+            <a class="button button-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img
+            src="ali-kassem.jpg"
+            alt="Portrait of Ali Kassem"
+            width="680"
+            height="907"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+      </section>
+
+      <section id="about" class="section wrap">
+        <h2>About me</h2>
+        <div class="section-body">
+          <p>
+            I'm a Full-Stack Software Developer with a Technical License in IT –
+            Software, passionate about software engineering and AI-augmented
+            development.
+          </p>
+          <p>
+            I build, test, and deploy full-stack applications using modern
+            technologies, with a focus on clean architecture, secure APIs,
+            database design, and reliable software solutions.
+          </p>
+
+          <dl class="facts">
+            <div>
+              <dt>Focus</dt>
+              <dd>Full-Stack Development</dd>
+            </div>
+            <div>
+              <dt>Specialization</dt>
+              <dd>Backend &amp; APIs</dd>
+            </div>
+            <div>
+              <dt>Experience</dt>
+              <dd>Software Engineering Internship</dd>
+            </div>
+          </dl>
+
+          <h3>Education</h3>
+          <div class="education">
+            <p class="education-degree">
+              Technical License in Information Technology – Software
+            </p>
+            <p class="education-meta">
+              Al-Afaq Institutes for Information &amp; Technology, 2023 – 2026
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section wrap">
+        <h2>Experience</h2>
+        <div class="section-body">
+          <article class="experience-item">
+            <div class="experience-head">
+              <div>
+                <h3>Back End Developer</h3>
+                <p class="experience-company">
+                  Techtalks · <span class="experience-type">Internship</span>
+                </p>
+              </div>
+              <div class="experience-meta">
+                <span>Aug 2026 – Oct 2026 · 3 mos</span>
+                <span>Remote</span>
+              </div>
+            </div>
+
+            <ul class="experience-bullets">
+              <li>
+                Engineered backend features for a property management platform,
+                covering database design, authentication, and role-based access
+                control.
+              </li>
+              <li>
+                Developed maintenance-request approval workflows and secure
+                caretaker invitation systems using Next.js Server Actions and
+                Prisma.
+              </li>
+              <li>
+                Contributed to collaborative software delivery through Git,
+                Jira, code reviews, and pull requests.
+              </li>
+            </ul>
+
+            <ul class="tags" aria-label="Technologies used">
+              <li>Next.js</li>
+              <li>TypeScript</li>
+              <li>Prisma</li>
+              <li>PostgreSQL</li>
+              <li>Docker</li>
+              <li>Git</li>
+              <li>Jira</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section wrap">
+        <h2>Skills</h2>
+        <div class="section-body">
+          <p>
+            Technologies and tools I use to develop, test, and deploy software
+            applications.
+          </p>
+
+          <div class="skill-groups">
+            <div class="skill-group">
+              <h3>Frontend</h3>
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>React</li>
+                <li>Next.js</li>
+                <li>Angular</li>
+                <li>Tailwind CSS</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Backend</h3>
+              <ul>
+                <li>C#</li>
+                <li>ASP.NET Core</li>
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>REST APIs</li>
+                <li>Entity Framework Core</li>
+                <li>Prisma ORM</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Databases</h3>
+              <ul>
+                <li>PostgreSQL</li>
+                <li>Microsoft SQL Server</li>
+                <li>MySQL</li>
+                <li>SQL</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3>Tools &amp; Practices</h3>
+              <ul>
+                <li>Git &amp; GitHub</li>
+                <li>Docker</li>
+                <li>GitHub Actions</li>
+                <li>Linux</li>
+                <li>Automated Testing</li>
+                <li>CI/CD</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section wrap">
+        <h2>Featured projects</h2>
+        <div class="section-body">
+          <article class="project">
+            <div class="project-head">
+              <h3>TaskTracker – .NET</h3>
+              <span class="project-mark" aria-hidden="true">01</span>
+            </div>
+            <p class="project-desc">
+              Developed a full-stack task management platform with secure
+              authentication, role-based authorization, project and task
+              management, and PostgreSQL integration. Built with ASP.NET Core
+              and React, with Docker-based deployment and automated CI
+              workflows.
+            </p>
+            <ul class="tags">
+              <li>C#</li>
+              <li>ASP.NET Core</li>
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>PostgreSQL</li>
+              <li>Docker</li>
+            </ul>
+            <div class="project-actions">
+              <a
+                class="project-link"
+                href="https://github.com/alikassem877/TaskTracker"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on GitHub
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a
+                class="project-link project-link-primary"
+                href="https://tasktracker71.netlify.app"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live Demo
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>TaskTracker – Spring Boot</h3>
+              <span class="project-mark" aria-hidden="true">02</span>
+            </div>
+            <p class="project-desc">
+              Developed a Java-based task management backend with JWT
+              authentication, resource ownership protection, database
+              migrations, and automated integration testing. Containerized the
+              application and configured a CI workflow.
+            </p>
+            <ul class="tags">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Spring Security</li>
+              <li>PostgreSQL</li>
+              <li>Flyway</li>
+              <li>Docker</li>
+            </ul>
+            <div class="project-actions">
+              <a
+                class="project-link"
+                href="https://github.com/alikassem877/tasktracker-spring"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on GitHub
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>SwiftPulse Engine</h3>
+              <span class="project-mark" aria-hidden="true">03</span>
+            </div>
+            <p class="project-desc">
+              Built a full-stack financial messaging simulation platform
+              demonstrating cross-border payment workflows using the ISO 20022
+              standard. Generates pacs.008 payment messages and simulates
+              pacs.002 confirmations, with transaction monitoring and XML
+              inspection.
+            </p>
+            <ul class="tags">
+              <li>C#</li>
+              <li>ASP.NET Core</li>
+              <li>Next.js</li>
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>SQLite</li>
+              <li>Docker</li>
+              <li>ISO 20022</li>
+            </ul>
+            <div class="project-actions">
+              <a
+                class="project-link"
+                href="https://github.com/alikassem877/SwiftPulse-Engine"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View on GitHub
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a
+                class="project-link project-link-primary"
+                href="https://payment-dashboard-bay.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live Demo
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>Dealer SaaS</h3>
+              <span class="project-mark" aria-hidden="true">04</span>
+            </div>
+            <p class="project-desc">
+              Building a dealership management platform with inventory, lead,
+              and sales management features using a modern full-stack
+              architecture. Currently under active development.
+            </p>
+            <ul class="tags">
+              <li>Next.js</li>
+              <li>TypeScript</li>
+              <li>PostgreSQL</li>
+              <li>Prisma</li>
+              <li>Docker</li>
+            </ul>
+            <p class="project-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              In active development
+            </p>
+          </article>
+
+          <article class="project">
+            <div class="project-head">
+              <h3>Baytak Care</h3>
+              <span class="project-mark" aria-hidden="true">05</span>
+            </div>
+            <p class="project-desc">
+              Remote property monitoring and management platform built with a
+              six-member team during my Techtalks Back End Developer Internship,
+              featuring role-based access control, caretaker invitations, and
+              maintenance approval workflows.
+            </p>
+            <ul class="tags">
+              <li>Next.js</li>
+              <li>TypeScript</li>
+              <li>PostgreSQL</li>
+              <li>Prisma</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section wrap">
+        <h2>Contact</h2>
+        <div class="section-body">
+          <p>
+            I'm open to junior software engineering opportunities, internships,
+            and collaborations. Feel free to reach out!
+          </p>
+
+          <div class="contact-quick">
+            <button
+              type="button"
+              class="copy-email-btn"
+              id="copy-email-btn"
+              data-email="3alikassem123@gmail.com"
+            >
+              Copy Email Address
+            </button>
+            <span class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></span>
+          </div>
+
+          <ul class="contact-list">
+            <li>
+              <a href="mailto:3alikassem123@gmail.com">
+                <span class="contact-mark" aria-hidden="true">@</span>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">3alikassem123@gmail.com</span>
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.linkedin.com/in/alikassem877"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-mark" aria-hidden="true">in</span>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">alikassem877</span>
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://github.com/alikassem877"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-mark" aria-hidden="true">GH</span>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">alikassem877</span>
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://wa.me/96171385617"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-mark" aria-hidden="true">WA</span>
+                <span class="contact-label">WhatsApp</span>
+                <span class="contact-value">Message me</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner wrap">
+        <p>© 2026 Ali Kassem. All rights reserved.</p>
+        <a href="#home" class="back-to-top">Back to top ↑</a>
       </div>
+    </footer>
 
-      <div class="skill-group">
-        <h3>Databases</h3>
-        <ul>
-          <li>PostgreSQL</li>
-          <li>SQL</li>
-          <li>MySQL</li>
-          <li>Microsoft SQL Server</li>
-        </ul>
-      </div>
-
-      <div class="skill-group">
-        <h3>Tools</h3>
-        <ul>
-          <li>Git</li>
-          <li>GitHub</li>
-          <li>Docker</li>
-          <li>Linux</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section id="projects" class="section wrap">
-  <h2>Featured projects</h2>
-  <div class="section-body">
-
-    <article class="project">
-      <div class="project-head">
-        <h3>Dealer SaaS</h3>
-        <i class="fa-solid fa-car" aria-hidden="true"></i>
-      </div>
-      <p>
-        Built and deployed a multi-tenant dealership management
-        platform using Next.js, TypeScript, PostgreSQL, and Prisma.
-        Includes inventory, lead, and sales management.
-        Currently under active development.
-      </p>
-      <ul class="tags" aria-label="Technologies used">
-        <li>Next.js</li>
-        <li>TypeScript</li>
-        <li>PostgreSQL</li>
-        <li>Prisma</li>
-        <li>Docker</li>
-      </ul>
-      <p>
-        
-<a
-  class="project-link"
-  href="https://github.com/alikassem877/dealer-saas"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  <i class="fa-brands fa-github" aria-hidden="true"></i>
-  View on GitHub
-  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-</a>
-
-      </p>
-      </p>
-    </article>
-
-    <article class="project">
-      <div class="project-head">
-        <h3>Baytak Care</h3>
-        <i class="fa-solid fa-house" aria-hidden="true"></i>
-      </div>
-      <p>
-        Contributing to a remote property monitoring platform
-        during my TechTalks Software Engineering Internship.
-        Collaborating with a six-member team to develop
-        full-stack features.
-      </p>
-      <ul class="tags" aria-label="Technologies used">
-        <li>Next.js</li>
-        <li>TypeScript</li>
-        <li>PostgreSQL</li>
-        <li>Prisma</li>
-      </ul>
-    </article>
-
-    <article class="project">
-      <div class="project-head">
-        <h3>Personal Portfolio</h3>
-        <i class="fa-solid fa-globe" aria-hidden="true"></i>
-      </div>
-      <p>
-        Built a responsive personal portfolio with light and
-        dark themes and mobile-friendly navigation.
-      </p>
-      <ul class="tags" aria-label="Technologies used">
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-      </ul>
-      <p>
-        
-<a
-  class="project-link"
-  href="https://github.com/alikassem877/my-portfolio"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  <i class="fa-brands fa-github" aria-hidden="true"></i>
-  View on GitHub
-  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-</a>
-
-      </p>
-    </article>
-
-  </div>
-</section>
-
-
-<section id="contact" class="section wrap">
-  <h2>Contact</h2>
-  <div class="section-body">
-    <p>
-      I'm open to junior software engineering opportunities,
-      internships, and collaborations. Feel free to reach out!
-    </p>
-
-    <ul class="contact-list">
-      <li>
-        <a href="mailto:3alikassem123@gmail.com">
-          <i class="fa-regular fa-envelope" aria-hidden="true"></i>
-          Email
-          <span>3alikassem123@gmail.com</span>
-        </a>
-      </li>
-
-      <li>
-        <a href="https://www.linkedin.com/in/alikassem877"
-           target="_blank" rel="noopener noreferrer">
-          <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-          LinkedIn
-          <span>alikassem877</span>
-        </a>
-      </li>
-
-      <li>
-        <a href="https://github.com/alikassem877"
-           target="_blank" rel="noopener noreferrer">
-          <i class="fa-brands fa-github" aria-hidden="true"></i>
-          GitHub
-          <span>alikassem877</span>
-        </a>
-      </li>
-     
-     <li>
-        <a href="https://wa.me/96171385617"
-          target="_blank"
-          rel="noopener noreferrer">
-          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-         WhatsApp
-         <span>Message me</span>
-         </a>
-     </li>
- 
-    </ul>
-  </div>
-</section>
-</main>
-
-<footer>
-  <div class="wrap"><p>© 2026 Ali Kassem. All rights reserved.</p></div>
-</footer>
-<script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>

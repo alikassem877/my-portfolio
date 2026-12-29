@@ -12,9 +12,11 @@ The portfolio highlights my work as a Junior Software Engineer and Full-Stack De
 
 ## Featured Projects
 
-- **Dealer SaaS** — Multi-tenant automotive dealership management platform.
-- **Baytak Care** — Remote property monitoring platform developed during my TechTalks Software Engineering Internship.
-- **BankSystem** — Banking system backend built with ASP.NET Core using a layered architecture.
+- **TaskTracker – .NET** — Full-stack task management platform built with ASP.NET Core and React.
+- **TaskTracker – Spring Boot** — Java task management backend built with Spring Boot and Spring Security.
+- **SwiftPulse Engine** — ISO 20022 financial messaging simulation platform built with ASP.NET Core and Next.js.
+- **Dealer SaaS** — Dealership management platform currently under active development.
+- **Baytak Care** — Remote property monitoring platform contributed to during my TechTalks Software Engineering Internship.
 
 ## Technologies
 
