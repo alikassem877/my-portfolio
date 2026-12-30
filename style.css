@@ -626,6 +626,80 @@ h1, h2, h3 {
   transform: translateY(-2px);
 }
 
+
+/* ---------- Certifications ---------- */
+.certification-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.certification-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--bg-raised);
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.certification-card:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
+  background: var(--bg-elevated);
+}
+
+.certification-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  margin-bottom: 14px;
+}
+
+.certification-provider {
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.certification-date {
+  color: var(--muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.certification-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.08rem;
+  line-height: 1.35;
+}
+
+.certification-card p {
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.certifications-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  color: var(--accent);
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: gap 0.2s ease;
+}
+
+.certifications-link:hover {
+  gap: 12px;
+}
+
 /* ---------- Contact ---------- */
 .contact-quick {
   display: flex;
@@ -791,6 +865,7 @@ footer {
 @media (max-width: 560px) {
   .wrap { width: calc(100% - 32px); }
   .skill-groups { grid-template-columns: 1fr; }
+  .certification-grid { grid-template-columns: 1fr; }
   .hero-actions .button { flex: 1 1 100%; }
 
   .contact-list a {
@@ -821,4 +896,49 @@ footer {
   }
   body { background: #fff; color: #000; }
   .hero { min-height: auto; padding-top: 0; }
+}
+
+
+/* Modern Lucide icon alignment */
+
+.button,
+.project-link,
+.certifications-link,
+.copy-email-btn,
+.back-to-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.button svg,
+.project-link svg,
+.certifications-link svg,
+.copy-email-btn svg,
+.back-to-top svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.section h3 svg,
+.skill-group h3 svg {
+  width: 19px;
+  height: 19px;
+  vertical-align: middle;
+  margin-right: 7px;
+}
+
+.contact-mark svg {
+  width: 19px;
+  height: 19px;
+}
+
+.brand-icon {
+  width: 18px;
+  height: 18px;
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+  fill: currentColor;
 }
